@@ -1,0 +1,79 @@
+ツール数: 3
+
+━━━ TEST 1: check_news (デフォルト=世界横断, 5件) ━━━
+# 📰 🌐 世界の最新ニュース
+
+取得日時: 2026/3/1 23:05:37
+件数: 5
+
+## 1. SaaS in, SaaS out: Here’s what’s driving the SaaSpocalypse
+💻 **TechCrunch** · 5分前
+🔗 https://techcrunch.com/2026/03/01/saas-in-saas-out-heres-whats-driving-the-saaspocalypse/
+> What's behind the SaaSpocalypse? It simply seems a new supreme has risen.
+
+## 2. The Next Military Steps in Iran
+💰 **Bloomberg** · 7分前
+🔗 https://www.bloomberg.com/news/videos/2026-03-01/the-next-military-steps-in-iran-video
+> After US and Israeli attacks on Iran, Colonel Wayne Sanders looks at the next potential military steps in the country. Sanders, a senior defense research analyst for Bloomberg Intellilgence, speaks with David Gura and Christina Ruffini on 'Bloomberg This Weekend. (Source: Bloomberg)
+
+## 3. Live updates: Israel hits Iran as Tehran appoints interim leadership
+💰 **CNBC** · 7分前
+🔗 https://www.cnbc.com/2026/03/01/us-iran-live-updates-khamenei-death-trump-gulf-strikes.html
+> Follow the latest news after the U.S. and Israel launched a massive attack on Iran that reportedly killed Iran's Supreme Leader Ayatollah Ali Khamenei.
+
+## 4. Who was Iran’s supreme leader, Ayatollah Ali Khamenei?
+🌍 **Al Jazeera** · 15分前
+🔗 https://www.aljazeera.com/video/newsfeed/2026/3/1/who-was-irans-supreme-leader-ayatollah-ali-khamenei?traffic_source=rss
+> Iranian state media confirmed that Ayatollah Ali Khamenei, Iran’s supreme leader was killed in a joint US-Israeli strike
+
+## 5. Watch: How US-Israel strikes on Iran unfolded... in two minutes
+🌍 **BBC World** · 16分前
+🔗 https://www.bbc.com/news/videos/clyv5rnd8r0o?at_medium=RSS&at_campaign=rss
+> Iran launched retaliatory attacks in the Middle East after US-Israel strikes across the country.
+
+
+━━━ TEST 2: check_news (tech, 5件) ━━━
+# 📰 💻 テクノロジー
+
+取得日時: 2026/3/1 23:05:38
+件数: 5
+
+## 1. SaaS in, SaaS out: Here’s what’s driving the SaaSpocalypse
+💻 **TechCrunch** · 5分前
+🔗 https://techcrunch.com/2026/03/01/saas-in-saas-out-heres-whats-driving-the-saaspocalypse/
+> What's behind the SaaSpocalypse? It simply seems a new supreme has risen.
+
+## 2. Column | Asking Eric: Grandson has no motivation; daughter enables him - The Washington Post
+💻 **Google News Tech** · 1時間前
+🔗 https://news.google.com/rss/articles/CBMikwFBVV95cUxPc1BxWW9nTUduaUxYSXNGY0wtZUQyN0R6dFJ5cXFWRVJtS1RmWmpXQXJ5azJpeFpVTF9LUGptWHdtVGlTY2gtcDlWOF9MUzVaZk92V3htblRQSml1RGdqUXF1aUp3ejYwVGs2VVZ0S3dxd1Zid2ZncExtZHVTQmVjdzF1MC1KN1U5UnlrZmlDZWo0NEk?oc=5
+> Column | Asking Eric: Grandson has no motivation; daughter enables him&nbsp;&nbsp;The Washington Post
+
+## 3. Honor’s Magic V6 is the first foldable with an IP69 rating
+💻 **The Verge** · 1時間前
+🔗 https://www.theverge.com/tech/887104/honor-magic-v6-thinnest-battery-launch-mwc
+> For the third year running, Honor has announced what it says is the world's thinnest book-style folding phone. For the second year, it's combined that with the biggest battery in any foldable too. This year, for its third and final trick, the company went ahead and made sure it was the first foldabl
+
+## 4. Review: Fallout 4: Anniversary Edition (Switch 2) - A Solid Port With Plenty Of Extra Content, And Bugs - Nintendo Life
+💻 **Google News Tech** · 1時間前
+🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxQS2pKemVMbzdPMENmQ1hEX3NhWlN4aGppazBDbm80aHY4VERBSHZ4ajI5ZmJSQmFkUUR3aUhMZTVFTEJGU3ZObGNSMTZOMlZSV1lPRTU5RHZHSG9uSjNvSVZHWWd5b1FHR0NLMmp2RmN3Q0JOWWV2UVBkNTlDMXlXbWYzWG8tVXRNZWRYbQ?oc=5
+> Review: Fallout 4: Anniversary Edition (Switch 2) - A Solid Port With Plenty Of Extra Content, And Bugs&nbsp;&nbsp;Nintendo LifeEnjoy your return to the surface in Fallout 4: Anniversary Edition!&nbsp;&nbsp;nintendo.comFallout 4 Update Confirmed by Bethesda, Adds What We All Want&nbsp;&nbsp;GAMINGbi
+
+## 5. Ghostty – Terminal Emulator
+💻 **Hacker News** · 1時間前
+🔗 https://ghostty.org/docs
+> Article URL: https://ghostty.org/docs Comments URL: https://news.ycombinator.com/item?id=47206009 Points: 17 # Comments: 1
+
+
+━━━ TEST 3: list_categories ━━━
+# 📋 ニュースカテゴリ一覧
+
+- **world**: 🌍 世界ニュース - BBC, Reuters, Al Jazeera, AP, NHK World
+- **tech**: 💻 テクノロジー - TechCrunch, The Verge, Ars Technica, Hacker News
+- **business**: 💰 ビジネス - CNBC, Bloomberg, Google News
+- **science**: 🔬 サイエンス - Nature, Science Daily, NASA
+- **sports**: ⚽ スポーツ - ESPN, BBC Sport
+- **entertainment**: 🎬 エンタメ - Variety, Hollywood Reporter
+- **japan**: 🇯🇵 日本 - Yahoo!ニュース, NHK, はてなブックマーク
+
+使い方: `check_news` でカテゴリを指定してください。
+━━━ 完了 ━━━
